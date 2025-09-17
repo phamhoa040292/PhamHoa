@@ -1,0 +1,5 @@
+{
+  "name": "Tách Nền AI by Phạm Hòa",
+  "description": "An application that uses AI to remove the background from an image, isolating the main subject. Users can upload an image and download the result with a transparent background.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,8 @@
+export enum AppState {
+  READY,
+  IMAGE_UPLOADED,
+  PROCESSING,
+  UPSCALING,
+  DONE,
+  ERROR,
+}
